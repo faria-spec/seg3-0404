@@ -18,3 +18,13 @@ jobs:
           git --version 
           node -- version
           npm --version
+  job03:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: Use of context objects
+        run: | 
+          echo "${{github.actor}}"
+          echo "${{github.repository}}"
+          echo "${{github.sha}}"
+          echo "${{runner.os}}"
+          echo "${{runner.arch}}"
